@@ -183,7 +183,7 @@ ANALYZE olist.sellers;
 ANALYZE olist.geolocation;
 ANALYZE olist.product_category_name_translation;
 
--- 4. Добавление PK/FK. Если проверка выше показывает ошибки, исправьте исходные данные.
+-- 4. Добавление PK/FK.
 \set ON_ERROR_STOP on
 BEGIN;
 ALTER TABLE olist.customers ADD CONSTRAINT pk_customers PRIMARY KEY (customer_id);
